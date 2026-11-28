@@ -4,7 +4,7 @@ The "Fashion World" is a user-friendly web-based platform
 designed to make online shopping simple, convenient, and 
 enjoyable. It provides customers with an easy way to explore 
 different products, view product details, compare prices, and 
-choose items according to their needs.  The catalogue is 
+choose items according to their needs. The catalogue is 
 designed with an attractive layout and organized product 
 categories to help users find their desired products quickly. 
 This project aims to provide a smooth shopping experience 
